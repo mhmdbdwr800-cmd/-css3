@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: white;
+    background-color: #a1c3ff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav {
+    background-color: #3574e6;
+    height: 60px;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 400px;
+}
+nav .logo {
+    font-size: 30px;
+    font-weight: 700;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+nav ul li a {
+    text-decoration: none;
+    border: solid 1px #0151CC;
+    padding: 6px 14px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 20px;
+}
+nav ul li a:hover {
+    background-color: #A1C3FF;
+    color: #0a52cb;
+}
+.hero-section {
+    background-color: #0151cc;
+    padding: 0 400px ;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-section h1 {
+    font-size: 46px;
+}
+.hero-section p {
+    font-size: 21px;
+}
+.hero-section img {
+    width: 400px;
+    height: 400px;
+}
+.cards {
+    padding-inline: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    column-gap: 20px;
+}
+.cards div {
+    background-color: #0a52cb;
+    border-radius: 12px;
+    padding: 0 20px;
+    width: 320px;
+}
+.cards div h1 {
+    text-transform: capitalize;
+    font-size: 28px;
+}
+.cards div p {
+    font-size: 18px;
+}
